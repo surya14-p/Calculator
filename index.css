@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(83, 85, 87);
+    text-align: center;
+    padding-top:200px ;
+}
+h1,h3{
+    color: rgb(0, 247, 255);
+    font-size: 50px;
+}
+button{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+}
+input{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+}
+::placeholder{
+    color: #ffffff;
+}
